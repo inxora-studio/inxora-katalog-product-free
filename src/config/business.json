@@ -1,0 +1,33 @@
+{
+  "name": "Kairos",
+  "wordmark": "KAIROS",
+  "tagline": "Jam tangan pilihan",
+  "description": "Kairos menyeleksi jam tangan klasik dan modern satu per satu. Lihat koleksi, bandingkan harga, lalu tanyakan ketersediaan lewat WhatsApp. Demo Inxora Katalog Produk Free.",
+  "locale": "id-ID",
+  "demo": true,
+  "whatsapp": "",
+  "email": "",
+  "city": "Jakarta",
+  "address": "Jl. Contoh Raya No. 12, Jakarta Selatan",
+  "mapsUrl": "",
+  "openingHours": [
+    {
+      "days": "Senin - Sabtu",
+      "hours": "10.00 - 20.00"
+    },
+    {
+      "days": "Minggu",
+      "hours": "11.00 - 18.00"
+    }
+  ],
+  "marketplaces": [
+    {
+      "name": "Tokopedia",
+      "url": "https://www.tokopedia.com/"
+    },
+    {
+      "name": "Shopee",
+      "url": "https://shopee.co.id/"
+    }
+  ]
+}
